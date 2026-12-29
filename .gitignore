@@ -1,0 +1,13 @@
+# macOS files, created on non-Mac drives
+._*
+.DS_Store
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Python
+__pycache__/
+
+# Attached to the GitHub release instead, because they are too big
+Work table - Hero.blend

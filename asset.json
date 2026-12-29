@@ -1,0 +1,48 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "schema": 1,
+  "name": "work-table",
+  "title": "Work table",
+  "description": "An adjustable pine work table for Blender, with tapered legs and a drawer that opens, in the plain American style of about 1800.",
+  "version": "1.0.0",
+  "type": "assembly",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/work-table",
+  "tags": [
+    "1800s",
+    "antique",
+    "desk",
+    "drawer",
+    "furniture",
+    "pine",
+    "table",
+    "wood"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
+  "blender": {
+    "tested": "5.3"
+  },
+  "dependencies": {
+    "open": {
+      "StoryUniverseStudio/forged-iron": "1.1.3",
+      "StoryUniverseStudio/wood-oak": "1.0.5",
+      "StoryUniverseStudio/wood-pine": "1.0.2",
+      "StoryUniverseStudio/wood-pine-aged": "1.0.1"
+    },
+    "build": {
+      "StoryUniverseStudio/forged-iron": "1.1.3",
+      "StoryUniverseStudio/metal-fastener": "1.0.3",
+      "StoryUniverseStudio/turned-part": "1.0.0",
+      "StoryUniverseStudio/wood-oak": "1.0.5",
+      "StoryUniverseStudio/wood-pine-aged": "1.0.1",
+      "StoryUniverseStudio/wooden-board": "1.4.0",
+      "StoryUniverseStudio/wooden-peg": "1.0.1"
+    }
+  },
+  "release_files": {
+    "Work table - Hero.blend": {
+      "size": 154097693,
+      "sha256": "2ba400e01a175effd7d6859cacbc514db6cc1a558ce0198952056a5a970ae35e"
+    }
+  }
+}
