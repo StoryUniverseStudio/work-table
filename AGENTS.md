@@ -17,7 +17,7 @@ An adjustable pine work table for Blender, with tapered legs and a drawer that o
 - **Collection:** `Work table`. Its empty has the same name, and every piece is its child.
 - **Origin:** on the floor, under the middle of the top. X is the length and Z is up.
 - **The drawer is on the -Y side.**
-- **To open the drawer in a ready-made version,** move `Work table, drawer` along Y, from -0.331 when shut to -0.781. Nothing stops it going further.
+- **To open the drawer in a ready-made version,** move `Work table, drawer`. The `motion` property on it says how far it can go.
 - **Objects:** `Work table, <piece>`. For example, `Work table, top board 2`, `Work table, front left leg` and `Work table, knob`.
 - **Identical pieces share a mesh** in ready-made versions. Make one single-user before editing it.
 - **UVs:** `UVMap`, where 1 unit is 1 metre.

@@ -6,8 +6,17 @@
     {"name": "Length", "as": "L", "default": 1.22, "min": 0.7, "max": 3, "unit": "m"},
     {"name": "Width", "as": "W", "default": 0.76, "min": 0.45, "max": 1.4, "unit": "m"},
     {"name": "Height", "as": "H", "default": 0.735, "min": 0.4, "max": 1, "unit": "m"},
-    {"name": "Drawer open", "as": "A", "default": 0.0, "min": 0, "max": 0.6, "unit": "m", "about": "Pulls the drawer out. It stops before it falls"}
+    {"name": "Drawer open", "as": "A", "default": 0.0, "min": 0, "max": 0.6, "unit": "m", "about": "Pulls the drawer out. It stops before it falls", "motion": true}
   ],
+  "uses": {
+    "forged-iron": "github:StoryUniverseStudio/forged-iron",
+    "metal-fastener": "github:StoryUniverseStudio/metal-fastener",
+    "turned-part": "github:StoryUniverseStudio/turned-part",
+    "wood-oak": "github:StoryUniverseStudio/wood-oak",
+    "wood-pine-aged": "github:StoryUniverseStudio/wood-pine-aged",
+    "wooden-board": "github:StoryUniverseStudio/wooden-board",
+    "wooden-peg": "github:StoryUniverseStudio/wooden-peg"
+  },
   "parts": {
     "Wooden board": "wooden-board/Wooden board",
     "Metal fastener": "metal-fastener/Metal fastener",
