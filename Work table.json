@@ -1,0 +1,702 @@
+{
+  "recipe": 1,
+  "name": "Work table",
+  "size": 0.2,
+  "controls": [
+    {"name": "Length", "as": "L", "default": 1.22, "min": 0.7, "max": 3, "unit": "m"},
+    {"name": "Width", "as": "W", "default": 0.76, "min": 0.45, "max": 1.4, "unit": "m"},
+    {"name": "Height", "as": "H", "default": 0.735, "min": 0.4, "max": 1, "unit": "m"},
+    {"name": "Drawer open", "as": "A", "default": 0.0, "min": 0, "max": 0.6, "unit": "m", "about": "Pulls the drawer out. It stops before it falls"}
+  ],
+  "parts": {
+    "Wooden board": "wooden-board/Wooden board",
+    "Metal fastener": "metal-fastener/Metal fastener",
+    "Wooden peg": "wooden-peg/Wooden peg",
+    "Turned part": "turned-part/Turned part"
+  },
+  "materials": {
+    "Indoor pine": "wood-pine-aged/Aged pine",
+    "Indoor pine end grain": "wood-pine-aged/Aged pine",
+    "Forged iron": "forged-iron/Forged iron",
+    "Oak": "wood-oak/Oak wood",
+    "Oak end grain": "wood-oak/Oak wood"
+  },
+  "curves": {"Drawer knob": {"from": "turned-part/Turned part"}},
+  "places": [{"name": "drawer", "at": [0, "=-(W/2-0.045-0.004)-min(A, W-0.09-0.06-0.1)", "=H-0.023-0.018-0.002-0.041"]}],
+  "pieces": [
+    {
+      "name": "top board 1",
+      "at": [0, "=W/4*-1.5", "=H-0.0115"],
+      "part": "Wooden board",
+      "settings": {
+        "Point spacing": 1.6,
+        "Length": "=L",
+        "Width": "=W/4-0.0008",
+        "Thickness": 0.023,
+        "Edge radius": 0.0025,
+        "Seed": 41,
+        "Edge wear": 0.7,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "top nail 1",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*-1.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 2",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*-1.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, 2],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 3",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*-1.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, 3],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 4",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*-1.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, -2.283185],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 5},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top board 2",
+      "at": [0, "=W/4*-0.5", "=H-0.0115"],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Point spacing": 1.6,
+        "Length": "=L",
+        "Width": "=W/4-0.0008",
+        "Thickness": 0.023,
+        "Seed": 42,
+        "Edge wear": 0.7,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "top nail 5",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*-0.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, -1.283185],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 6",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*-0.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, -0.2831853],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 7",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*-0.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, 0.7168146],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 8",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*-0.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, 1.716815],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top board 3",
+      "at": [0, "=W/4*0.5", "=H-0.0115"],
+      "part": "Wooden board",
+      "settings": {
+        "Point spacing": 1.6,
+        "Length": "=L",
+        "Width": "=W/4-0.0008",
+        "Thickness": 0.023,
+        "Seed": 43,
+        "Edge wear": 0.7,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "top nail 9",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*0.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, 2.716815],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 5},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 10",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*0.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, -2.566371],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 11",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*0.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, -1.56637],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 12",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*0.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, -0.5663706],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 3},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top board 4",
+      "at": [0, "=W/4*1.5", "=H-0.0115"],
+      "x": [-1, 0, 0],
+      "y": [0, -1, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Point spacing": 1.6,
+        "Length": "=L",
+        "Width": "=W/4-0.0008",
+        "Thickness": 0.023,
+        "Edge radius": 0.0025,
+        "Seed": 44,
+        "Edge wear": 0.7,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0,
+        "Tool marks": 0.6
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "top nail 13",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*1.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, 0.4336294],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 14",
+      "at": ["=-(L/2-0.055-0.004-0.01)", "=W/4*1.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, 1.433629],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 5},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 15",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*1.5+W/4*-0.27", "=H-0.0004"],
+      "turn": [0, 0, 2.433629],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "top nail 16",
+      "at": ["=L/2-0.055-0.004-0.01", "=W/4*1.5+W/4*0.27", "=H-0.0004"],
+      "turn": [0, 0, -2.849556],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.045, "Shaft width": 0.0035, "Size 1": 0.0095, "Height 1": 0.0022, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "front left leg",
+      "at": ["=-(L/2-0.055-0.024)", "=-(W/2-0.045-0.024)", "=(H-0.023)/2"],
+      "x": [0, 0, -1],
+      "y": [0, -1, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Taper": 0.02,
+        "Taper start": 0.14,
+        "Length": "=H-0.023",
+        "Width": 0.048,
+        "Thickness": 0.048,
+        "Edge radius": 0.0028,
+        "Seed": 11,
+        "Edge wear": 0.75,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "peg 1",
+      "at": ["=-(L/2-0.055)", "=-(W/2-0.045-0.021)", "=H-0.023-0.034"],
+      "x": [0, 0, 1],
+      "y": [0, 1, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 2},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 2",
+      "at": ["=-(L/2-0.055-0.021)", "=-(W/2-0.045)", "=H-0.023-0.034"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 3},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 3",
+      "at": ["=-(L/2-0.055)", "=-(W/2-0.045-0.021)", "=H-0.023-0.128+0.034"],
+      "x": [0, 0, 1],
+      "y": [0, 1, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 4},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 4",
+      "at": ["=-(L/2-0.055-0.021)", "=-(W/2-0.045)", "=H-0.023-0.128+0.034"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 5},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "back left leg",
+      "at": ["=-(L/2-0.055-0.024)", "=W/2-0.045-0.024", "=(H-0.023)/2"],
+      "x": [0, 0, -1],
+      "y": [-1, 0, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Taper": 0.02,
+        "Taper start": 0.14,
+        "Length": "=H-0.023",
+        "Width": 0.048,
+        "Thickness": 0.048,
+        "Edge radius": 0.0028,
+        "Seed": 12,
+        "Edge wear": 0.75,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "peg 5",
+      "at": ["=-(L/2-0.055)", "=W/2-0.045-0.021", "=H-0.023-0.034"],
+      "x": [0, 0, 1],
+      "y": [0, 1, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 6",
+      "at": ["=-(L/2-0.055-0.021)", "=W/2-0.045", "=H-0.023-0.034"],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 2},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 7",
+      "at": ["=-(L/2-0.055)", "=W/2-0.045-0.021", "=H-0.023-0.128+0.034"],
+      "x": [0, 0, 1],
+      "y": [0, 1, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 3},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 8",
+      "at": ["=-(L/2-0.055-0.021)", "=W/2-0.045", "=H-0.023-0.128+0.034"],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 4},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "front right leg",
+      "at": ["=L/2-0.055-0.024", "=-(W/2-0.045-0.024)", "=(H-0.023)/2"],
+      "x": [0, 0, -1],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Taper": 0.02,
+        "Taper start": 0.14,
+        "Length": "=H-0.023",
+        "Width": 0.048,
+        "Thickness": 0.048,
+        "Edge radius": 0.0028,
+        "Seed": 13,
+        "Edge wear": 0.75,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "peg 9",
+      "at": ["=L/2-0.055", "=-(W/2-0.045-0.021)", "=H-0.023-0.034"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 5},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 10",
+      "at": ["=L/2-0.055-0.021", "=-(W/2-0.045)", "=H-0.023-0.034"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 11",
+      "at": ["=L/2-0.055", "=-(W/2-0.045-0.021)", "=H-0.023-0.128+0.034"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 2},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 12",
+      "at": ["=L/2-0.055-0.021", "=-(W/2-0.045)", "=H-0.023-0.128+0.034"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 3},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "back right leg",
+      "at": ["=L/2-0.055-0.024", "=W/2-0.045-0.024", "=(H-0.023)/2"],
+      "x": [0, 0, -1],
+      "y": [0, 1, 0],
+      "part": "Wooden board",
+      "settings": {
+        "Taper": 0.02,
+        "Taper start": 0.14,
+        "Length": "=H-0.023",
+        "Width": 0.048,
+        "Thickness": 0.048,
+        "Edge radius": 0.0028,
+        "Seed": 14,
+        "Edge wear": 0.75,
+        "Knocks": 0.6,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "peg 13",
+      "at": ["=L/2-0.055", "=W/2-0.045-0.021", "=H-0.023-0.034"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 4},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 14",
+      "at": ["=L/2-0.055-0.021", "=W/2-0.045", "=H-0.023-0.034"],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 5},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 15",
+      "at": ["=L/2-0.055", "=W/2-0.045-0.021", "=H-0.023-0.128+0.034"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "peg 16",
+      "at": ["=L/2-0.055-0.021", "=W/2-0.045", "=H-0.023-0.128+0.034"],
+      "x": [0, 0, 1],
+      "y": [1, 0, 0],
+      "part": "Wooden peg",
+      "settings": {"Length": 0.032, "Thickness": 0.0085, "Above ground": 0.0009, "Point": 0, "Notch": 0, "Knife marks": 0.5, "Bend": 0, "Hammered": 0.25, "Seed": 2},
+      "materials": {"Wood": "Oak", "End grain": "Oak end grain"}
+    },
+    {
+      "name": "left end",
+      "at": ["=-(L/2-0.055-0.004-0.01)", 0, "=H-0.023-0.064"],
+      "x": [0, 1, 0],
+      "y": [0, 0, -1],
+      "part": "Wooden board",
+      "settings": {"Length": "=(W/2-0.045-0.048)*2+0.002", "Width": 0.128, "Thickness": 0.02, "Edge radius": 0.0022, "Seed": 20, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "right end",
+      "at": ["=L/2-0.055-0.004-0.01", 0, "=H-0.023-0.064"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=(W/2-0.045-0.048)*2+0.002", "Width": 0.128, "Thickness": 0.02, "Edge radius": 0.0022, "Seed": 22, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "back rail",
+      "at": [0, "=W/2-0.045-0.004-0.01", "=H-0.023-0.064"],
+      "x": [-1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=(L/2-0.055-0.048)*2+0.002", "Width": 0.128, "Thickness": 0.02, "Edge radius": 0.0022, "Seed": 24, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "front rail, left of the drawer",
+      "at": ["=-(0.232+(((L/2-0.055-0.048)*2-0.46)/2-0.001)/2)", "=-(W/2-0.045-0.004)+0.01", "=H-0.023-0.064"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {
+        "Length": "=((L/2-0.055-0.048)*2-0.46)/2-0.001",
+        "Width": 0.128,
+        "Thickness": 0.02,
+        "Edge radius": 0.0022,
+        "Seed": 25,
+        "Knocks": 0.35,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "front rail, right of the drawer",
+      "at": ["=0.232+(((L/2-0.055-0.048)*2-0.46)/2-0.001)/2", "=-(W/2-0.045-0.004)+0.01", "=H-0.023-0.064"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {
+        "Length": "=((L/2-0.055-0.048)*2-0.46)/2-0.001",
+        "Width": 0.128,
+        "Thickness": 0.02,
+        "Edge radius": 0.0022,
+        "Seed": 27,
+        "Knocks": 0.35,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "rail above the drawer",
+      "at": [0, "=-(W/2-0.045-0.004)+0.01", "=H-0.023-0.009"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": 0.464, "Width": 0.018, "Thickness": 0.02, "Edge radius": 0.0022, "Seed": 28, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "rail below the drawer",
+      "at": [0, "=-(W/2-0.045-0.004)+0.01", "=H-0.023-0.128+0.012"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": 0.464, "Width": 0.024, "Thickness": 0.02, "Edge radius": 0.0022, "Seed": 29, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "left drawer runner",
+      "at": [-0.218, 0, "=H-0.023-0.128+0.024-0.0105"],
+      "x": [0, 1, 0],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", 
+        "Length": "=(W/2-0.045-0.048)*2+0.096-0.052",
+        "Width": 0.042,
+        "Thickness": 0.019,
+        "Edge radius": 0.0022,
+        "Seed": 30,
+        "Edge wear": 0.8,
+        "Knocks": 0.35,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "left drawer guide",
+      "at": [-0.242, 0, "=H-0.023-0.128+0.024+0.0115"],
+      "x": [0, 1, 0],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=(W/2-0.045-0.048)*2+0.096-0.052", "Width": 0.02, "Edge radius": 0.0022, "Seed": 33, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "right drawer runner",
+      "at": [0.218, 0, "=H-0.023-0.128+0.024-0.0105"],
+      "x": [0, 1, 0],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", 
+        "Length": "=(W/2-0.045-0.048)*2+0.096-0.052",
+        "Width": 0.042,
+        "Thickness": 0.019,
+        "Edge radius": 0.0022,
+        "Seed": 32,
+        "Edge wear": 0.8,
+        "Knocks": 0.35,
+        "Cracks": 0.25,
+        "Warp": 0.05
+      },
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "right drawer guide",
+      "at": [0.242, 0, "=H-0.023-0.128+0.024+0.0115"],
+      "x": [0, 1, 0],
+      "y": [1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Detail": "Standard", "Length": "=(W/2-0.045-0.048)*2+0.096-0.052", "Width": 0.02, "Edge radius": 0.0022, "Seed": 35, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "drawer front",
+      "on": "drawer",
+      "at": [0, "=-(W/2-0.045-0.004)+0.01--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-(H-0.023-0.018-0.002-0.041)"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": 0.457, "Width": 0.082, "Thickness": 0.02, "Edge radius": 0.0022, "Seed": 51, "Edge wear": 0.7, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "drawer left side",
+      "on": "drawer",
+      "at": [-0.2205, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)/2-0.0004--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.037-(H-0.023-0.018-0.002-0.041)"],
+      "x": [0, 1, 0],
+      "y": [0, 0, -1],
+      "part": "Wooden board",
+      "settings": {"Length": "=W-0.09-0.06", "Width": 0.074, "Thickness": 0.012, "Edge radius": 0.0022, "Seed": 52, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "drawer left back nail 1",
+      "on": "drawer",
+      "at": [-0.2266, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)-0.0085--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.037+-0.01998-(H-0.023-0.018-0.002-0.041)"],
+      "x": [0, 1, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.028, "Shaft width": 0.0035, "Size 1": 0.006, "Height 1": 0.0022, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "drawer left back nail 2",
+      "on": "drawer",
+      "at": [-0.2266, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)-0.0085--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.037+0.01998-(H-0.023-0.018-0.002-0.041)"],
+      "x": [0, 1, 0],
+      "y": [0, 0, -1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.028, "Shaft width": 0.0035, "Size 1": 0.006, "Height 1": 0.0022, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "drawer right side",
+      "on": "drawer",
+      "at": [0.2205, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)/2-0.0004--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.037-(H-0.023-0.018-0.002-0.041)"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": "=W-0.09-0.06", "Width": 0.074, "Thickness": 0.012, "Edge radius": 0.0022, "Seed": 54, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "drawer right back nail 1",
+      "on": "drawer",
+      "at": [0.2266, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)-0.0085--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.037+-0.01998-(H-0.023-0.018-0.002-0.041)"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.028, "Shaft width": 0.0035, "Size 1": 0.006, "Height 1": 0.0022, "Seed": 2},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "drawer right back nail 2",
+      "on": "drawer",
+      "at": [0.2266, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)-0.0085--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.037+0.01998-(H-0.023-0.018-0.002-0.041)"],
+      "x": [0, 1, 0],
+      "y": [0, 0, 1],
+      "part": "Metal fastener",
+      "settings": {"Length": 0.028, "Shaft width": 0.0035, "Size 1": 0.006, "Height 1": 0.0022, "Seed": 4},
+      "materials": {"Metal": "Forged iron"}
+    },
+    {
+      "name": "drawer back",
+      "on": "drawer",
+      "at": [0, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)-0.008--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.037+0.0065-(H-0.023-0.018-0.002-0.041)"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Wooden board",
+      "settings": {"Length": 0.429, "Width": 0.061, "Thickness": 0.013, "Edge radius": 0.0022, "Seed": 57, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "drawer bottom",
+      "on": "drawer",
+      "at": [0, "=-(W/2-0.045-0.004)+0.02+(W-0.09-0.06)/2--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-0.041+0.0075-(H-0.023-0.018-0.002-0.041)"],
+      "x": [0, 1, 0],
+      "y": [-1, 0, 0],
+      "part": "Wooden board",
+      "settings": {"Length": "=W-0.09-0.06-0.002", "Width": 0.431, "Thickness": 0.008, "Edge radius": 0.001, "Seed": 58, "Knocks": 0.35, "Cracks": 0.25, "Warp": 0.05},
+      "materials": {"Wood": "Indoor pine", "End grain": "Indoor pine end grain"}
+    },
+    {
+      "name": "knob",
+      "on": "drawer",
+      "at": [0, "=-(W/2-0.045-0.004)--(W/2-0.045-0.004)", "=H-0.023-0.018-0.002-0.041-(H-0.023-0.018-0.002-0.041)"],
+      "x": [1, 0, 0],
+      "y": [0, 0, 1],
+      "part": "Turned part",
+      "settings": {"Outline": {"curve": "Drawer knob"}, "Edge wear": 0.7},
+      "materials": {"Sides": "Oak", "Ends": "Oak end grain"}
+    }
+  ],
+ "ready_made": [
+  {"name": "Work table"}
+ ]
+}
