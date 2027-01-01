@@ -31,7 +31,10 @@
     "Oak end grain": "wood-oak/Oak wood"
   },
   "curves": {"Drawer knob": {"from": "turned-part/Turned part"}},
-  "places": [{"name": "drawer", "at": [0, "=-(W/2-0.045-0.004)-min(A, W-0.09-0.06-0.1)", "=H-0.023-0.018-0.002-0.041"]}],
+  "places": [
+    {"name": "drawer", "at": [0, "=-(W/2-0.045-0.004)-min(A, W-0.09-0.06-0.1)", "=H-0.023-0.018-0.002-0.041"]},
+    {"name": "top front", "at": [0, "=-W/2", "=H"]}
+  ],
   "pieces": [
     {
       "name": "top board 1",

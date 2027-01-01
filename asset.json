@@ -4,7 +4,7 @@
   "name": "work-table",
   "title": "Work table",
   "description": "An adjustable pine work table for Blender, with tapered legs and a drawer that opens, in the plain American style of about 1800.",
-  "version": "2.1.1",
+  "version": "2.2.0",
   "type": "assembly",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/work-table",
@@ -22,7 +22,7 @@
       "StoryUniverseStudio/wooden-peg": "1.1.0"
     },
     "build": {
-      "StoryUniverseStudio/asset-format": "1.7.2",
+      "StoryUniverseStudio/asset-format": "1.12.0",
       "StoryUniverseStudio/forged-iron": "1.1.4",
       "StoryUniverseStudio/metal-fastener": "1.1.0",
       "StoryUniverseStudio/turned-part": "1.1.0",
